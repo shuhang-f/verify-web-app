@@ -1,0 +1,14 @@
+{
+  "baseUrl": "http://127.0.0.1:4173",
+  "setup": [],
+  "services": [
+    {
+      "name": "web",
+      "command": ["node", "server.mjs"],
+      "port": 4173,
+      "health": "http://127.0.0.1:4173/",
+      "timeoutSeconds": 30
+    }
+  ],
+  "teardown": []
+}
