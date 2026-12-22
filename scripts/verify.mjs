@@ -394,8 +394,10 @@ async function browserCommand(action, flags) {
       return console.log("Browser stopped.");
     case "goto":
       return withPage(async (page) => {
-        const target = flags._[0];
-        if (!target) fail("Pass a path such as / or /access.");
+        const target = flags._[0] ?? "/";
+        if (/^[a-z]:[\\/]/i.test(target)) {
+          fail("Git Bash turned the path into a Windows folder. Leave out the leading slash, or pass no path for the home page.");
+        }
         await page.goto(new URL(target, readConfig().baseUrl).href, { timeout: timeout ?? 120_000 });
         console.log(page.url());
       });

@@ -25,7 +25,7 @@ cd verify-web-app/example
 npm install
 node ../scripts/verify.mjs up
 node ../scripts/verify.mjs browser start
-node ../scripts/verify.mjs browser goto /
+node ../scripts/verify.mjs browser goto
 node ../scripts/verify.mjs browser fill --label "New task" --value "Buy milk"
 node ../scripts/verify.mjs browser click --role button --name "Add"
 node ../scripts/verify.mjs browser wait --text "Buy milk"

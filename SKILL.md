@@ -29,12 +29,15 @@ looks off and before trusting a result. If it reports a problem, do not continue
 
 ```bash
 node $v browser start             # headless, with its own profile; --headed to watch
-node $v browser goto /
+node $v browser goto
 node $v browser snapshot          # accessibility tree; find element names here first
 node $v browser fill --label "New task" --value "Buy milk"
 node $v browser click --role button --name "Add"
 node $v browser wait --text "Buy milk"
 ```
+
+`goto` with no path opens the home page. Write other paths without the leading slash
+(`goto settings`), because Git Bash on Windows rewrites `/settings` into a folder path.
 
 Each action reconnects to the same browser, so page state carries over. Find elements
 with `--role` plus `--name` (add `--exact` when one name is a prefix of another),

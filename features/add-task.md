@@ -20,7 +20,7 @@ A user types a task and it appears in the list. Tasks survive a reload.
   `node $v browser click --role button --name "Add"`. `Buy milk` appears in the list.
 - **Enter.** `node $v browser fill --label "New task" --value "Call Sam"`, then
   `node $v browser press --key Enter --label "New task"`. `Call Sam` appears.
-- **Persist.** `node $v browser goto /`, then `node $v browser wait --text "Call Sam"`.
+- **Persist.** `node $v browser goto`, then `node $v browser wait --text "Call Sam"`.
 - **After.** `node $v browser screenshot --path add-task/after.png`
 
 ## Gotchas
