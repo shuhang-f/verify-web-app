@@ -45,3 +45,5 @@ The screenshot is saved in `example/.verify/evidence/add-task/after.png`.
 
 [SKILL.md](SKILL.md) holds the agent's instructions, and
 [features/](features/README.md) shows how to write a recipe for each feature.
+
+See also [leaderboard-card](https://github.com/shuhang-f/leaderboard-card), a skill that turns a ranked list into a branded card for social posts.
